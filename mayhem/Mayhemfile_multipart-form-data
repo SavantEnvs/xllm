@@ -1,0 +1,9 @@
+project: savantenvs/xllm
+target: multipart-form-data
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/multipart-form-data/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/multipart_form_data_fuzz
+    libfuzzer: true
+    timeout: 5

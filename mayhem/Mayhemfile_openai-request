@@ -1,0 +1,9 @@
+project: savantenvs/xllm
+target: openai-request
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/openai-request/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/openai_request_fuzz
+    libfuzzer: true
+    timeout: 5

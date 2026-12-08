@@ -1,0 +1,6 @@
+go <tool_call>get_weather
+<arg_key>location</arg_key>
+<arg_value>Paris</arg_value>
+<arg_key>days</arg_key>
+<arg_value>2</arg_value>
+</tool_call>

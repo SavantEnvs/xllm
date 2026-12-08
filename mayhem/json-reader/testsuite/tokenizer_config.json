@@ -1,0 +1,1 @@
+{"bos_token":"<s>","eos_token_id":2,"chat_template":"{% for m in messages %}{{ m.content }}{% endfor %}","a":{"b":{"c":true}}}

@@ -1,0 +1,9 @@
+project: savantenvs/xllm
+target: function-call-parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/function-call-parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/function_call_parser_fuzz
+    libfuzzer: true
+    timeout: 5
