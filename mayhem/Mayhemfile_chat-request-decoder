@@ -1,0 +1,9 @@
+project: savantenvs/xllm
+target: chat-request-decoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/chat-request-decoder/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/chat_request_decoder_fuzz
+    libfuzzer: true
+    timeout: 5

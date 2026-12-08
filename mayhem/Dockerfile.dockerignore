@@ -1,0 +1,7 @@
+# Per-Dockerfile ignore file: takes precedence over upstream's root .dockerignore
+# (which excludes everything but docker/ recipes, and .git). The commit image needs
+# the full repo including .git history.
+mayhem/build/
+**/__pycache__/
+.DS_Store
+*.swp

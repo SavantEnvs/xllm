@@ -1,0 +1,17 @@
+multipart/form-data; boundary="q b"
+--q b
+Content-Disposition: form-data; name="prompt"
+
+hello
+--q b
+Content-Disposition: form-data; name="timestamp_granularities[]"
+
+word
+--q b
+Content-Disposition: form-data; name="image"; filename="x.png"
+Content-Type: image/png
+
+‰PNG
+
+
+--q b--

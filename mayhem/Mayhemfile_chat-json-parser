@@ -1,0 +1,9 @@
+project: savantenvs/xllm
+target: chat-json-parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/chat-json-parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz/chat_json_parser_fuzz
+    libfuzzer: true
+    timeout: 5

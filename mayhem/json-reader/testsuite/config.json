@@ -1,0 +1,1 @@
+{"model_type":"glm4_moe","eos_token_id":[151329,151336],"architectures":["Glm4MoeForCausalLM"],"vision_config":{"hidden_size":1536},"text_config":{"rope_scaling":{"type":"yarn"}},"torch_dtype":"bfloat16","max_position_embeddings":131072}
